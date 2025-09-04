@@ -1,1 +1,1 @@
-"Truong Xu�n Nh?t - 23162073" 
+Trương Xuân Nhật - 23162073 
